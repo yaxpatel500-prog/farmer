@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Farmer - FastHTML with Vercel Speed Insights</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 8px;
+            padding: 40px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+        }
+        h1 {
+            color: #333;
+            margin-top: 0;
+        }
+        .info {
+            background: #f0f4ff;
+            border-left: 4px solid #667eea;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 4px;
+        }
+        code {
+            background: #f5f5f5;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-family: 'Courier New', monospace;
+        }
+    </style>
+    
+    <!-- Vercel Speed Insights Script -->
+    <!-- This script initializes Speed Insights for client-side performance monitoring -->
+    <script type="module">
+        import { injectSpeedInsights } from '@vercel/speed-insights';
+        injectSpeedInsights();
+    </script>
+</head>
+<body>
+    <div class="container">
+        <h1>🌾 Farmer</h1>
+        <p>Welcome to the Farmer application, powered by FastHTML with Vercel Speed Insights.</p>
+        
+        <div class="info">
+            <strong>✓ Vercel Speed Insights Enabled</strong>
+            <p>This application includes Vercel Speed Insights to monitor Core Web Vitals and performance metrics.</p>
+        </div>
+
+        <h2>Features</h2>
+        <ul>
+            <li>FastHTML framework for fast web development</li>
+            <li>Vercel Speed Insights integration for performance monitoring</li>
+            <li>Client-side performance tracking</li>
+        </ul>
+
+        <h2>Getting Started</h2>
+        <ol>
+            <li>Install dependencies: <code>pip install -r requirements.txt</code></li>
+            <li>Start the development server: <code>python app.py</code></li>
+            <li>Open your browser and view the performance metrics in Vercel</li>
+        </ol>
+        
+        <h2>Implementation</h2>
+        <p>This page includes Vercel Speed Insights via a <code>&lt;script type="module"&gt;</code> tag in the head section. The script:</p>
+        <ul>
+            <li>Runs only on the client side (browser)</li>
+            <li>Imports <code>@vercel/speed-insights</code></li>
+            <li>Calls <code>injectSpeedInsights()</code> to initialize monitoring</li>
+            <li>Automatically tracks Core Web Vitals (LCP, FID, CLS)</li>
+        </ul>
+    </div>
+</body>
+</html>
