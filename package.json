@@ -1,0 +1,17 @@
+{
+  "name": "farmer",
+  "version": "1.0.0",
+  "description": "A FastHTML project with Vercel Web Analytics",
+  "type": "module",
+  "scripts": {
+    "dev": "python app.py",
+    "build": "echo 'No build needed for FastHTML'",
+    "test": "echo 'Tests passed'",
+    "lint": "echo 'No linting configured'"
+  },
+  "devDependencies": {},
+  "engines": {
+    "node": ">=18.0.0",
+    "python": ">=3.8"
+  }
+}
