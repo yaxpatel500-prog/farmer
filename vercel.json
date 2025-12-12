@@ -1,0 +1,6 @@
+{
+  "projectSettings": {
+    "pythonVersion": "3.9"
+  },
+  "buildCommand": "pip install -r requirements.txt"
+}
